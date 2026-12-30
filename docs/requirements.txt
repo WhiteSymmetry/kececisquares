@@ -4,5 +4,5 @@ urllib3>=2.8.1
 sphinx_copybutton
 sphinx-autobuild
 myst_parser
-Pygments>=2.21.0
+Pygments>=2.21.1
 requests>=2.34.2
